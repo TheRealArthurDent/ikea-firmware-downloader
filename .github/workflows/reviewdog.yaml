@@ -29,7 +29,7 @@ jobs:
           reporter: github-pr-review
 
       - name: YAML lint
-        uses: reviewdog/action-yamllint@v1.26.1
+        uses: reviewdog/action-yamllint@v1.26.2
         with:
           reporter: github-pr-review
 
